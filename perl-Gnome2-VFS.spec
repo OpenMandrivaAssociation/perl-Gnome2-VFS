@@ -3,8 +3,8 @@
 
 Summary:	Perl module for the gnome2-2.x VFS libraries
 Name:		perl-%{module}
-Version:	1.081
-Release:26
+Version:	1.084
+Release:1
 License:	LGPLv2.1+
 Group:		Development/GNOME and GTK+
 # http://sourceforge.net/project/showfiles.php?group_id=64773&package_id=102457
