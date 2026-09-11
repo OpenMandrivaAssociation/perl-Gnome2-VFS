@@ -9,7 +9,7 @@ License:	LGPLv2.1+
 Group:		Development/GNOME and GTK+
 # http://sourceforge.net/project/showfiles.php?group_id=64773&package_id=102457
 Url:		https://gtk2-perl.sf.net/
-Source0:	%{module}-%{version}.tar.bz2
+Source0:	%{module}-%{version}.tar.gz
 Source100:	%{name}.rpmlintrc
 BuildRequires:	make
 BuildRequires:	perl-Glib => 1.00
